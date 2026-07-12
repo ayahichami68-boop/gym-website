@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AyaGym - Boutique</title>
+<link rel="stylesheet" href="bootstrap.min.css">
+  
+  <style>
+    body {
+      background-image:url(ag.jpeg) ;
+      background-color: #000;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    h1 {
+      color: yellow;
+      margin-top: 40px;
+      font-weight: bold;
+    }
+
+    .product-card {
+      background-color: #111;
+      border: 2px solid black;
+      border-radius: 15px;
+      transition: 0.3s;
+      overflow: hidden;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px ;
+    }
+
+    .product-card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .btn-aya {
+      background-color: yellow;
+      color: #000;
+      font-weight: bold;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-aya:hover {
+      background-color: yellow;
+    }
+    p{
+      background-color: yellow;
+      color: black;
+    }
+
+    .navbar {
+      background-color: #111 ;
+      border-bottom: 2px solid yellow;
+    }
+
+    .navbar a {
+      color: white ;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      color: white ;
+    }
+      nav .nav-link {
+      color: white ;
+      margin-right: 15px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">AyaGym</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+           <li class="nav-item"><a class="nav-link" href="accuiel.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="A propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="activity.html">Activités</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tarifs.html">Tarifs</a></li>
+           <li class="nav-item"><a class="nav-link active" href="boutique.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link active" href="barber.html">Barber</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="container text-center my-5">
+    <h1>🛒 Boutique de Protéines</h1>
+    <p>Découvrez nos meilleurs produits pour booster vos performances 💪</p>
+
+    <div class="row mt-4">
+      <div class="col-md-4 mb-4">
+        <div class="card product-card">
+          <img src="ad.jpeg" class="card-img-top" alt="Whey Protein">
+          <div class="card-body">
+            <h5 class="card-title text-warning">protéines</h5>
+            <p class="card-text">Protéine pure pour une récupération musculaire rapide.</p>
+            <p class="fw-bold">899 MAD</p>
+            <button class="btn btn-aya">Ajouter au panier</button>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="col-md-4 mb-4">
+        <div class="card product-card">
+          <img src="a.jpeg" class="card-img-top" alt="Barres Énergétiques">
+          <div class="card-body">
+            <h5 class="card-title text-warning">protéines</h5>
+            <p class="card-text">protéines pour vos entraînements.</p>
+            <p class="fw-bold">499 MAD</p>
+            <button class="btn btn-aya">Ajouter au panier</button>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="col-md-4 mb-4">
+        <div class="card product-card">
+          <img src="ah.jpeg" class="card-img-top" alt="Shaker">
+          <div class="card-body">
+            <h5 class="card-title text-warning">protéines</h5>
+            <p class="card-text">Mélangez vos suppléments facilement avec style.</p>
+            <p class="fw-bold">799MAD</p>
+            <button class="btn btn-aya">Ajouter au panier</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AyaGym - Activités</title>
+<link rel="stylesheet" href="bootstrap.min.css">
+
+<style>
+
+body {
+  background-color: black;
+  background-image: url(ag.jpeg);
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+nav .nav-link {
+  color: white;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.navbar {
+  background-color: #111;
+  border-bottom: 2px solid yellow;
+}
+
+h2 {
+  color: yellow;
+  margin: 120px 0 40px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.activity-card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: rgba(0,0,0,0.6);
+  border: 1px solid yellow;
+  transition: transform 0.4s ease;
+  animation: fadeIn 1s ease forwards;
+  animation-fill-mode: both;
+}
+
+.activity-card:hover {
+  transform: scale(1.05) rotateY(10deg);
+}
+
+.activity-card img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+  animation: zoomRotate 4s ease infinite alternate;
+  animation-fill-mode: forwards;
+}
+
+@keyframes zoomRotate {
+  0% { transform: scale(1) rotate(0deg); }
+  100% { transform: scale(1.1) rotate(3deg); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+h5 {
+  background: yellow;
+  color: black;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+p {
+  color: yellow;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">AyaGym</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="accuiel.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="A propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="activity.html">Activités</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tarifs.html">Tarifs</a></li>
+           <li class="nav-item"><a class="nav-link active" href="boutique.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link active" href="barber.html">Barber</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section id="services" class="container text-center">
+
+  <h2>Nos activités</h2>
+
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card activity-card">
+        <img src="aj.jpeg" alt="Musculation">
+        <div class="card-body">
+          <h5 class="card-title">Musculation</h5>
+          <p>Équipements modernes pour tous les groupes musculaires.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card activity-card">
+        <img src="ghi.jpg" alt="Fitness">
+        <div class="card-body">
+          <h5 class="card-title">Fitness</h5>
+          <p>Cours encadrés afin d’améliorer votre endurance & force.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card activity-card">
+        <img src="yoga.jpg" alt="Yoga">
+        <div class="card-body">
+          <h5 class="card-title">Yoga</h5>
+          <p>Détendez votre esprit et renforcez votre corps.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card activity-card">
+        <img src="af.jpeg" alt="Piscine">
+        <div class="card-body">
+          <h5 class="card-title">Piscine</h5>
+          <p>Entraînement complet dans notre piscine moderne 🏊‍♀💪</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card activity-card">
+        <img src="ao.jpeg" alt="Boxe Training">
+        <div class="card-body">
+          <h5 class="card-title">Boxe</h5>
+          <p>Défoulez-vous avec nos coachs professionnels en boxe.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card activity-card">
+        <img src="ar.jpeg" alt="Cardio">
+        <div class="card-body">
+          <h5 class="card-title">Cardio</h5>
+          <p>Brûlez des calories rapidement avec nos machines modernes.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AyaGym - Contact</title>
+<link rel="stylesheet" href="bootstrap.min.css">
+<style>
+body { font-family:'Poppins',sans-serif; background:black;
+background-image: url(ag.jpeg);
+color: yellow;
+ }
+section { padding:80px 0; text-align:center; 
+}
+h1 { color:yellow; margin-bottom:40px; text-transform:uppercase;
+ }
+.contact input, .contact textarea { border-radius:10px; margin-bottom:15px; 
+}
+    div{
+      background-color: black;
+    }
+.btn-contact { border-radius:30px; background:yellow; color:black; padding:10px 25px; transition:0.3s;
+ }
+.btn-contact:hover { background:yellow; transform:scale(1.05);
+color: black; }
+
+    .navbar {
+      background-color: #111 ;
+      border-bottom: 2px solid yellow;
+    }
+
+    .navbar a {
+      color: white;
+      font-weight: bold;
+    }
+    
+      nav .nav-link {
+      color: white;
+      margin-right: 15px;
+    }
+</style>
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">AyaGym</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+           <li class="nav-item"><a class="nav-link" href="accuiel.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="A propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="activity.html">Activités</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tarifs.html">Tarifs</a></li>
+           <li class="nav-item"><a class="nav-link active" href="boutique.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link active" href="barber.html">Barber</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<section class="container contact">
+  <h1><strong> Contactez-nous</h1></strong>
+  <p><strong>📍 Avenue Rue la resistance, mohammedia</strong></p>
+  <p><strong>📞 +212 6 36 25 97 08 </strong></p>
+  <p> <strong>📧 contact@ayagym.ma </strong></p>
+  <form class="mt-4">
+    <input type="text" class="form-control" placeholder="Votre nom" required>
+    <input type="email" class="form-control" placeholder="Votre email" required>
+      <input type="numero :" class="form-control" placeholder="Votre numero" required>
+    <textarea class="form-control" rows="4" placeholder="Votre message" required></textarea>
+    <button type="submit" class="btn btn-contact">Envoyer</button>
+  </form>
+</section>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AyaGym - Barber</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: black;
+      color: white;
+      background-image: url(aq.jpeg);
+    }
+
+
+    nav {
+      background-color: black;
+    }
+    nav .nav-link {
+      color: white;
+      margin-right: 15px;
+      font-weight: bold;
+    }
+
+    
+    .hero {
+      background: url(barber-bg.jpg) no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 700;
+      color: yellow;
+      text-transform: uppercase;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-top: 15px;
+    }
+    .navbar {
+  background-color: #111;
+  border-bottom: 2px solid yellow;
+}
+
+    .btn-yellow {
+      padding: 12px 30px;
+      background: yellow;
+      border-radius: 30px;
+      color: black;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn-yellow:hover {
+      transform: scale(1.05);
+    }
+
+    
+    .barber-card {
+      background: #000;
+      border: 1px solid yellow;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .barber-card:hover {
+      transform: rotateY(180deg);
+    }
+
+    .barber-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      backface-visibility: hidden;
+    }
+
+    .barber-card .card-body {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: black;
+      padding-top: 90px;
+      color: white;
+      backface-visibility: hidden;
+      transform: rotateY(180deg);
+    }
+
+    h2 {
+      color: yellow;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+    #services:hover {
+     color: yellow;
+      background-color: black;
+      transform: scale(1.05);
+      border-color: yellow;
+    }
+    section{
+      color: yellow;
+    }
+
+  </style>
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">AyaGym</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+           <li class="nav-item"><a class="nav-link" href="accuiel.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="A propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="activity.html">Activités</a></li>
+        <li class="nav-item"><a class="nav-link " href="tarifs.html">Tarifs</a></li>
+           <li class="nav-item"><a class="nav-link " href="boutique.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link " href="barber.html">Barber</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Espace Barber</h1>
+    <p>Un look frais après votre entraînement 🔥</p>
+    <a href="#services" class="btn btn-yellow mt-4" id="services">Découvrir nos services</a>
+  </div>
+</section>
+
+
+<section id="services" style="padding: 80px 0; background: #111;">
+  <div class="container text-center">
+
+    <h2>Nos Services</h2>
+
+    <div class="row justify-content-center">
+
+      <div class="col-md-4 mb-4">
+        <div class="barber-card">
+          <img src="at.jpeg" alt="Barber">
+          <div class="card-body">
+            <h5 style="color: yellow;">Coupe Classique</h5>
+            <p>Style simple & propre pour tous les jours.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="barber-card">
+          <img src="dr.jpg" alt="Barber">
+          <div class="card-body">
+            <h5 style="color: yellow;">Fade / Dégradé</h5>
+            <p>Un look moderne réalisé par nos experts.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="barber-card">
+          <img src="as.jpeg" alt="Barber">
+          <div class="card-body">
+            <h5 style="color: yellow;">Taille de Barbe</h5>
+            <p>Ligne nette et finition parfaite.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

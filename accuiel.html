@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AyaGym - Accueil</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+
+  <style>
+  body {
+  background-color: black;
+  background-image: url(ag.jpeg);
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+     
+    
+   nav .nav-link {
+  color: white;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.navbar {
+  background-color: #111;
+  border-bottom: 2px solid yellow;
+}
+    .hero {
+      background: url(ag.jpeg) no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+      background-color: yellow;
+    }
+div{
+  background-image: url(ag.jpeg);
+  color: yellow;
+
+}
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+   
+    
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-top: 20px;
+    }
+    .hero a{
+      background-color: yellow;
+    }
+
+    .btn-danger {
+      padding: 12px 30px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      transition: 0.3s;
+      background-color: yellow;
+      color: black;
+     
+    }
+
+
+    #aya:hover {
+     color: yellow;
+      background-color: black;
+      transform: scale(1.05);
+      border-color: yellow;
+    }
+   
+    
+
+  </style>
+</head>
+
+<body>
+
+ <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="AyaGym">AyaGym</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+           <li class="nav-item"><a class="nav-link" href="accuiel.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="A propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="activity.html">Activités</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tarifs.html">Tarifs</a></li>
+           <li class="nav-item"><a class="nav-link active" href="boutique.html">Shop</a></li>
+            <li class="nav-item"><a class="nav-link active" href="barber.html">Barber</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Bienvenue à AyaGym</h1>
+      <p><strong>Transformez votre corps et votre esprit avec nos coachs professionnels 💪</strong></p>
+      <a href="contact.html" class="btn btn-danger mt-3"id="aya">Rejoignez-nous</a>
+    </div>
+    
+    
+
+  </section>
+  
+
+</body>
+</html>
